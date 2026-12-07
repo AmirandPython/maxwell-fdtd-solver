@@ -1,0 +1,3 @@
+Eigenfrequencies (MHz): [ 560.86366882  945.47389849 1116.8560735  1367.94969725]
+FDTD peak (MHz): 560.881806
+Relative difference (%): 0.003234

@@ -1,0 +1,3 @@
+FFT frequency: 900554155.592 Hz
+Analytical frequency: 900764232.764 Hz
+Relative error: 0.02332%
